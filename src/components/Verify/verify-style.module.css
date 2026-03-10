@@ -1,0 +1,112 @@
+.verify_wrap{
+    width: 100%;
+    height: 77vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.code_container{
+    width: 456px;
+    height: 254px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.v_top{
+    display: flex;
+    width: 100%;
+    height: 48px;
+    align-items: center;
+}
+
+.v_back_btn{
+    width: 9px;
+    height: 17px;
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+
+.v_back_btn:hover{
+    transform: scale(1.3);
+}
+
+.v_mid{
+    text-align: center;
+}
+.v_mid h2{
+    color: #FCFCFD;
+    font-size: 24px;
+}
+
+.v_mid p{
+    color: #F5F5F5;
+    font-size: 14px;
+}
+
+.v_inputs{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.positive_input{
+    border: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background-color: #333333;
+    outline: none;
+    box-shadow: none;
+    font-size: 24px;
+    color: #F5F5F5;
+    text-align: center;
+}
+
+.error_input{
+    border: 1px solid #D32F2F;
+}
+
+
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.v_bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+@media (max-width: 1024px) {
+   
+    
+}
+
+@media (max-width: 768px) {
+   
+
+}
+
+@media (max-width: 480px) {
+    .code_container{
+    width: 95%;
+
+}
+}

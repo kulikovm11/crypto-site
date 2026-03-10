@@ -1,0 +1,97 @@
+.phone_input{
+    width: 100%;
+    height: 56px;
+    border-radius: 32px;
+    background-color: #333333;
+    border: none;
+    padding: 0 20px; 
+    box-sizing: border-box; 
+    color: #fff; 
+    font-size: 16px;
+    margin-top: 8px;
+    outline: none;
+    box-shadow: none;
+}
+
+.phone_input{
+    width:79% ;
+}
+
+/* PHONE WRAPPER */
+.phone_wrapper {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.phone_left {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  width: 119px;
+  height: 56px;
+  background: #333333;
+  border-radius: 32px;
+  padding: 0px 10px;
+  cursor: pointer;
+  user-select: none;
+  min-width: 120px;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.phone_left .flag {
+  width: 24px;
+  height: 18px;
+}
+
+.phone_code {
+  margin-left: 8px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.arrow {
+  margin-left: 5px;
+  font-size: 12px;
+  color: #fff;
+}
+
+/* PHONE INPUT */
+
+/* DROPDOWN COUNTRIES */
+.dropdown_login {
+  position: absolute;
+  top: 335px;
+  left: 0;
+  background: #333333;
+  width: 190px;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 10;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.dropdown_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.dropdown_item:hover {
+  background: #444;
+}
+
+.country_name {
+  margin-left: 8px;
+  flex: 1;
+}
+
+.country_code {
+  font-weight: 500;
+}
